@@ -10,7 +10,7 @@ I build tools that detect attacks and investigate the ones that get through.
 
 | Project | What it shows |
 |---|---|
-| **[CloudGuard](https://github.com/mohamedojaheen/cloudguard)** | ML intrusion detection for AWS VPC Flow Logs with a live SOC dashboard |
+| **[CloudGuard](https://github.com/mohamedojaheen/cloudguard)** | Dual-engine ML intrusion detection on AWS flow logs, with a live dashboard, tested with 14 attacks |
 | **[Incident Response with Security Onion](https://github.com/mohamedojaheen/security-onion-incident-response)** | Four intrusions investigated and mapped to MITRE ATT&CK |
 | **[Malware Forensics Case Study](https://github.com/mohamedojaheen/malware-forensics-case-study)** | Memory, disk and network forensics, from infection to recovery |
 | **[Phishing Website Detection](https://github.com/mohamedojaheen/phishing-website-detection)** | Neural network classifier, 96.8% test accuracy on the UCI dataset |
