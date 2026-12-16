@@ -1,4 +1,4 @@
-# Cybersecurity · Cloud Security · Machine Learning
+<img src="assets/banner.svg" alt="Cybersecurity, cloud security and machine learning" width="100%">
 
 I build tools that detect attacks and investigate the ones that get through.
 
